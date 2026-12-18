@@ -10,8 +10,8 @@ Mobile time clock, REST API and admin dashboard as one connected system.
 | Database / Auth / Storage | Supabase (PostgreSQL, Auth, Storage, Realtime) | `/backend/supabase/schema.sql` |
 
 ## Videos
-- Walkthrough (4-5 min): <https://drive.google.com/file/d/1LNvmuVYjcV0i51hJ5I_YBMK3QAHLT82g/view?usp=drive_link>
-- Strength Showcase (2-3 min, area: <Backend | Mobile | Dashboard | Frontend>): <https://drive.google.com/file/d/1H80-MG1DMFggdsZn-Jw82PMWcxy8HqQ7/view?usp=drive_link>
+- Walkthrough : <https://drive.google.com/file/d/1LNvmuVYjcV0i51hJ5I_YBMK3QAHLT82g/view?usp=drive_link>
+- Strength Showcase (area: < Mobile >): <https://drive.google.com/file/d/1H80-MG1DMFggdsZn-Jw82PMWcxy8HqQ7/view?usp=drive_link>
 
 ## Test credentials
 All seeded accounts use the password `Passw0rd!`.
